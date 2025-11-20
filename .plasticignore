@@ -1,0 +1,25 @@
+#
+# Plastic SCM ignore rules for Unity projects
+#
+
+# Unity auto-generated caches
+/Library/
+/Logs/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/MemoryCaptures/
+/Recordings/
+/UserSettings/
+
+# IDE caches
+/.vscode/
+/.vs/
+
+# Generated project/solution files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs

@@ -1,0 +1,4 @@
+repository "LeftAloneGames/LeftAloneGames@18968325378387@cloud"
+  path "/"
+    br "/main"
+    co "/main"
